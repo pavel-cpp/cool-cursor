@@ -3,7 +3,7 @@
 Светящийся шлейф за текстовой кареткой во всей Windows. Порт IntelliJ-плагина
 [Smooth Caret Trail](https://github.com/glycin/cool-cursor) (MIT, © glycin) на Rust.
 
-[English](README.md) · [Скачать](https://github.com/pavel-cpp/cool-cusor/releases/latest)
+[English](README.md) · [Скачать](https://github.com/pavel-cpp/cool-cursor/releases/latest)
 
 ## Сборка
 

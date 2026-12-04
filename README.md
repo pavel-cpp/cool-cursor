@@ -9,7 +9,7 @@ A glowing trail behind the text caret, system-wide on Windows. A Rust port of th
 
 ## Install
 
-Download from [Releases](https://github.com/pavel-cpp/cool-cusor/releases/latest):
+Download from [Releases](https://github.com/pavel-cpp/cool-cursor/releases/latest):
 
 - `cursor-trail-setup-*.exe`: per-user installer, no administrator rights needed. It can start
   Cursor Trail when you sign in.
